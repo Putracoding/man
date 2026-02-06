@@ -1,0 +1,8 @@
+{
+  "name": "Mandala Putra Firmansyah - Website Store",
+  "description": "A premium and modern digital storefront for high-quality website templates and custom web development services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
